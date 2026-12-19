@@ -1,12 +1,12 @@
 import type { SceneItem, SoundCategory, SoundDefinition, SerenaSleepStore } from '../types';
 
 export const SCENE_IMAGES = {
-  noctilucas: '/src/assets/images/scene_noctilucas_1797688212045.jpg',
-  atardecerPlaya: '/src/assets/images/scene_atardecer_playa_1797688213138.jpg',
-  atardecerCampo: '/src/assets/images/scene_atardecer_campo_1797688214484.jpg',
-  cabanaLluvia: '/src/assets/images/scene_cabana_lluvia_1797688213499.jpg',
-  bosqueNocturno: '/src/assets/images/scene_bosque_nocturno_1797688213400.jpg',
-  arroyoMontana: '/src/assets/images/scene_arroyo_montana_1797688213629.jpg',
+  noctilucas: './src/assets/images/scene_noctilucas_1797688212045.jpg',
+  atardecerPlaya: './src/assets/images/scene_atardecer_playa_1797688213138.jpg',
+  atardecerCampo: './src/assets/images/scene_atardecer_campo_1797688214484.jpg',
+  cabanaLluvia: './src/assets/images/scene_cabana_lluvia_1797688213499.jpg',
+  bosqueNocturno: './src/assets/images/scene_bosque_nocturno_1797688213400.jpg',
+  arroyoMontana: './src/assets/images/scene_arroyo_montana_1797688213629.jpg',
 } as const;
 
 export const SOUND_CATEGORIES: { id: 'all' | SoundCategory; label: string }[] = [
